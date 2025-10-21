@@ -1,0 +1,25 @@
+<svg width="22" height="59" viewBox="0 0 22 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_32_53)">
+<g clip-path="url(#paint0_angular_32_53_clip_path)" data-figma-skip-parse="true"><g transform="matrix(0 0.0195 -0.001 0 11 29.5)"><foreignObject x="-2000" y="-2000" width="4000" height="4000"><div xmlns="http://www.w3.org/1999/xhtml" style="background:conic-gradient(from 90deg,rgba(168, 140, 233, 1) 0deg,rgba(168, 140, 233, 1) 360deg,rgba(168, 140, 233, 1) 360deg);height:100%;width:100%;opacity:1"></div></foreignObject></g></g><rect x="10" y="10" width="2" height="39" data-figma-gradient-fill="{&#34;type&#34;:&#34;GRADIENT_ANGULAR&#34;,&#34;stops&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.65882354974746704,&#34;g&#34;:0.54901963472366333,&#34;b&#34;:0.91372549533843994,&#34;a&#34;:1.0},&#34;position&#34;:1.0},{&#34;color&#34;:{&#34;r&#34;:0.65882354974746704,&#34;g&#34;:0.54901963472366333,&#34;b&#34;:0.91372549533843994,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;stopsVar&#34;:[{&#34;color&#34;:{&#34;r&#34;:0.65882354974746704,&#34;g&#34;:0.54901963472366333,&#34;b&#34;:0.91372549533843994,&#34;a&#34;:1.0},&#34;position&#34;:1.0},{&#34;color&#34;:{&#34;r&#34;:0.65882354974746704,&#34;g&#34;:0.54901963472366333,&#34;b&#34;:0.91372549533843994,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;transform&#34;:{&#34;m00&#34;:1.2246468525851679e-16,&#34;m01&#34;:-2.0,&#34;m02&#34;:12.0,&#34;m10&#34;:39.0,&#34;m11&#34;:2.3880613757759671e-15,&#34;m12&#34;:10.0},&#34;opacity&#34;:1.0,&#34;blendMode&#34;:&#34;NORMAL&#34;,&#34;visible&#34;:true}"/>
+</g>
+<g filter="url(#filter1_d_32_53)">
+<rect x="10" y="10" width="2" height="39" fill="#40267D"/>
+</g>
+<defs>
+<filter id="filter0_f_32_53" x="0" y="0" width="22" height="59" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur_32_53"/>
+</filter>
+<clipPath id="paint0_angular_32_53_clip_path"><rect x="10" y="10" width="2" height="39"/></clipPath><filter id="filter1_d_32_53" x="6" y="6" width="10" height="47" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.25098 0 0 0 0 0.14902 0 0 0 0 0.490196 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_32_53"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_32_53" result="shape"/>
+</filter>
+</defs>
+</svg>
